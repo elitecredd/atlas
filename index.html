@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ATLAS: projeto de assistente inteligente para pesquisa de produtos, análise de oportunidades e organização de conteúdos para afiliados." />
+  <title>ATLAS — Assistente inteligente para afiliados</title>
+  <style>
+    :root { color-scheme: dark; --bg:#090d16; --panel:#111827; --line:#263247; --text:#f4f7fb; --muted:#aab6c8; --blue:#4ea1ff; --cyan:#65d6e8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:radial-gradient(ellipse at 80% 0%,#142b49 0,transparent 38%),var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { width:min(1040px,calc(100% - 40px)); margin:auto; }
+    header { padding:26px 0; border-bottom:1px solid rgba(255,255,255,.08); }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.12em; }
+    .mark { width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#06111e;font-weight:900;font-size:20px; }
+    .hero { padding:86px 0 64px; }
+    .eyebrow { color:var(--cyan);font-size:.8rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase; }
+    h1 { font-size:clamp(2.5rem,7vw,4.8rem);line-height:1.04;letter-spacing:-.045em;margin:16px 0 22px;max-width:820px; }
+    h1 span { color:var(--cyan); }
+    .lead { color:var(--muted);font-size:1.15rem;max-width:740px;margin:0; }
+    .status { display:inline-flex;align-items:center;gap:9px;margin-top:28px;padding:9px 14px;border:1px solid #36506e;border-radius:999px;background:#102039;color:#d8eaff;font-size:.9rem; }
+    .dot { width:8px;height:8px;border-radius:50%;background:#f0bd59; }
+    section { padding:34px 0 58px; }
+    h2 { font-size:1.7rem;letter-spacing:-.025em;margin:0 0 12px; }
+    .intro { color:var(--muted);max-width:760px;margin:0 0 26px; }
+    .grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px; }
+    .card { background:rgba(17,24,39,.82);border:1px solid var(--line);border-radius:18px;padding:22px; }
+    .card h3 { margin:0 0 8px;font-size:1.05rem; }
+    .card p { margin:0;color:var(--muted);font-size:.96rem; }
+    .num { color:var(--cyan);font-weight:800;font-size:.82rem;letter-spacing:.08em;margin-bottom:12px; }
+    .note { margin-top:24px;padding:18px 20px;border-left:3px solid var(--blue);background:#101b2c;border-radius:0 12px 12px 0;color:var(--muted); }
+    footer { border-top:1px solid rgba(255,255,255,.08);padding:26px 0 40px;color:#8e9bb0;font-size:.88rem; }
+    @media(max-width:650px){.hero{padding:62px 0 44px}.grid{grid-template-columns:1fr}.wrap{width:min(100% - 32px,1040px)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand"><div class="mark">A</div><div>ATLAS</div></div>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div class="eyebrow">Tecnologia • Pesquisa • Inteligência comercial</div>
+      <h1>Mais clareza para encontrar <span>oportunidades.</span></h1>
+      <p class="lead">O ATLAS é um projeto de assistente digital voltado a afiliados e operações de comércio eletrônico. A proposta é reunir pesquisa de produtos, análise de informações e organização de conteúdos em um fluxo de trabalho mais simples.</p>
+      <div class="status"><span class="dot"></span> Projeto em desenvolvimento</div>
+    </div>
+    <section class="wrap">
+      <h2>O que o ATLAS pretende oferecer</h2>
+      <p class="intro">A solução está sendo planejada para apoiar decisões e reduzir tarefas repetitivas na rotina de divulgação de produtos.</p>
+      <div class="grid">
+        <article class="card"><div class="num">01 / PESQUISA</div><h3>Descoberta de produtos</h3><p>Organizar pesquisas de produtos e categorias com potencial de interesse para campanhas de afiliados.</p></article>
+        <article class="card"><div class="num">02 / ANÁLISE</div><h3>Comparação de informações</h3><p>Reunir dados disponíveis, como preços, avaliações e características, para apoiar a análise de oportunidades.</p></article>
+        <article class="card"><div class="num">03 / CONTEÚDO</div><h3>Preparação de divulgação</h3><p>Ajudar a estruturar ideias, roteiros e materiais de conteúdo para divulgação responsável de produtos.</p></article>
+        <article class="card"><div class="num">04 / ORGANIZAÇÃO</div><h3>Fluxo de trabalho</h3><p>Organizar seleções e resultados para consulta e acompanhamento, com possibilidade de envio de resumos ao Telegram.</p></article>
+      </div>
+      <div class="note"><strong style="color:var(--text)">Transparência:</strong> o ATLAS está em fase de desenvolvimento. As integrações com plataformas de comércio eletrônico dependem de disponibilidade, aprovação e credenciais oficiais de cada serviço. A página não representa parceria, vínculo ou endosso de marketplaces.</div>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 ATLAS · Apresentação do projeto</div></footer>
+</body>
+</html>
